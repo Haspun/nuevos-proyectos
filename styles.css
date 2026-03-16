@@ -1,0 +1,81 @@
+@font-face {
+    font-family: figtree-extrabold;
+    src: url(./assets/fonts/static/Figtree-ExtraBold.ttf);
+}
+@font-face {
+    font-family: figtree-medium;
+    src: url(./assets/fonts/static/Figtree-Medium.ttf);
+}
+@font-face {
+    font-family: figtree-italic;
+    src: url(./assets/fonts/Figtree-Italic-VariableFont_wght.ttf);
+}
+@font-face {
+    font-family: figtree;
+    src: url(./assets/fonts/Figtree-VariableFont_wght.ttf);
+}
+
+
+body{
+    height: 100vh;
+    background-color: hsl(47, 88%, 63%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: figtree;
+}
+
+.container{
+    background-color: hsl(0, 0%, 100%);
+    width: 280px;
+    border-radius: 5%;
+    box-shadow: 7px 7px 0px 0px hsl(0, 0%, 7%);
+    border: 1px solid;
+}
+.img-container{
+    display: flex;
+    justify-content: center;
+    margin: 15px;
+}
+.text-container{
+    margin: 15px;
+}
+.img{
+    border-radius: 5%;
+}
+.learning{
+    background-color: hsl(47, 88%, 63%);
+    width: 70px;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: figtree-extrabold;
+    font-size: 12px;
+    border-radius: 3px;
+}
+.published{
+    font-family: figtree-medium;
+    font-size: 12px;
+}
+.htmlcss{
+    font-family: figtree-extrabold;
+    font-size: 18px;
+}
+.htmlcss:hover{
+    color: hsl(47, 88%, 63%);
+}
+.languages{
+    font-family: figtree-medium;
+    font-size: 12px;
+    color: hsl(0, 0%, 42%);
+}
+.greg{
+    font-family: figtree-extrabold;
+    font-size: 12px;
+    padding-left: 10px;
+}
+.greg-info{
+    display: flex;
+    align-items: center;
+}
